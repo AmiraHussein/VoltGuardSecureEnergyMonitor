@@ -1,0 +1,8 @@
+# SANITIZED DESIGN ONLY — configure in provider UI only if your HiveMQ plan supports
+# per-credential topic permissions. Replace <device_id> with this unit's ID.
+# CONNECT: client ID must equal em-<12 lowercase MAC hex digits>
+# PUBLISH: devices/<device_id>/telemetry
+# PUBLISH: devices/<device_id>/status
+# SUBSCRIBE + RECEIVE: devices/<device_id>/config
+# DENY all other client IDs and topic filters. No wildcard grants.
+# If plan cannot enforce this, do not claim least privilege; use AWS IoT Core policy.
