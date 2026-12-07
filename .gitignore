@@ -1,0 +1,15 @@
+# Local credentials and private keys
+secrets/
+*.key
+*.pem
+*.p12
+*.pfx
+credentials.json
+sdkconfig
+sdkconfig.old
+build/
+.pio/
+*.bin
+*.elf
+*.map
+evidence/private/
